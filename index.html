@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Rock Paper Scissors - Edukatif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎮 Rock Paper Scissors</h1>
+    <p>Game seru & edukatif untuk belajar logika</p>
+
+    <div class="score">
+        <span>Pemain: <b id="playerScore">0</b></span>
+        <span>Komputer: <b id="computerScore">0</b></span>
+    </div>
+
+    <div class="choices">
+        <button onclick="play('rock')">🪨 Batu</button>
+        <button onclick="play('paper')">📄 Kertas</button>
+        <button onclick="play('scissors')">✂️ Gunting</button>
+    </div>
+
+    <button class="reset" onclick="resetScore()">🔄 Reset Score</button>
+    <button class="edu" onclick="toggleEduMode()">🎓 Mode Edukatif: OFF</button>
+
+    <div class="result">
+        <p id="playerChoice"></p>
+        <p id="computerChoice"></p>
+        <h2 id="resultText"></h2>
+    </div>
+
+    <div id="eduBox" class="edu-box" style="display:none;">
+        <h3>📘 Penjelasan Logika</h3>
+        <p id="eduText">Aktifkan mode edukatif untuk melihat penjelasan.</p>
+
+        <h4>📌 Aturan Permainan</h4>
+        <ul>
+            <li>🪨 Batu mengalahkan ✂️ Gunting</li>
+            <li>✂️ Gunting mengalahkan 📄 Kertas</li>
+            <li>📄 Kertas mengalahkan 🪨 Batu</li>
+        </ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
